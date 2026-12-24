@@ -2,6 +2,9 @@
 
 A lightweight Windows desktop application built with WinUI 3 to quickly look up marketing names and internal model identifiers for various Apple devices.
 
+> [!NOTE]
+> Semi-Vibecoded with Gemini. Code reviewed by human.
+
 ---
 
 ## Features
@@ -24,11 +27,14 @@ A lightweight Windows desktop application built with WinUI 3 to quickly look up 
 
 ### Prerequisites
 
-* Visual Studio versions with `*.slnx` support (with **.NET desktop development** and **Windows application development** workloads installed)
-* .NET SDK 8.0
+* Any `Visual Studio` versions with `*.slnx` support (with **.NET desktop development** and **Windows application development** workloads installed)
+* `.NET SDK 8.0`
 
 ---
 
 ## Acknowledgments
 
 * Device model identifiers source: [pluwen/apple-device-model-list](https://github.com/pluwen/apple-device-model-list)
+
+## Special Thanks
+[Linux.do](https://linux.do/)
