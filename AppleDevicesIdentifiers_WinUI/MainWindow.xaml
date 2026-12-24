@@ -32,7 +32,7 @@
         <StackPanel Grid.Row="1" Margin="20,20,20,0">
             <TextBlock Margin="0,0,0,10" TextWrapping="Wrap">
                 <Run Text="Updated "/>
-                <Run Text="2026-07" FontWeight="Bold"/>
+                <Run Text="2026-12" FontWeight="Bold"/>
                 <LineBreak/>
                 <Run Text="Special Thanks: GitHub: "/>
                 <Run Text="pluwen/apple-device-model-list" FontWeight="Bold"/>
@@ -46,6 +46,7 @@
                 <ComboBoxItem Content="Apple TV" Tag="Apple TV"/>
                 <ComboBoxItem Content="Apple Watch" Tag="Apple Watch"/>
                 <ComboBoxItem Content="HomePod" Tag="HomePod"/>
+                <ComboBoxItem Content="Mac" Tag="Mac"/>
             </ComboBox>
 
             <TextBlock Text="Device Marketing Name" Margin="0,20,0,5"/>
