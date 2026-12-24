@@ -57,7 +57,7 @@
                     <TextBlock Text="Identifier" Style="{StaticResource SubtitleTextBlockStyle}" Margin="0,0,0,10"/>
                     <TextBlock Text="Your device identifier is:" Margin="0,0,0,5"/>
                     <Border Background="AliceBlue" CornerRadius="15" Height="60">
-                        <TextBlock x:Name="LblIdentifier" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="Black"/>
+                        <TextBlock x:Name="LblIdentifier" TextWrapping="Wrap" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="Black"/>
                     </Border>
                 </StackPanel>
             </Border>
