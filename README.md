@@ -1,9 +1,7 @@
 # Apple Devices Identifiers
 
 A lightweight Windows desktop application built with WinUI 3 to quickly look up marketing names and internal model identifiers for various Apple devices.
-
-> [!NOTE]
-> Semi-Vibecoded with Gemini. Code reviewed by human.
+<img width="1178" height="1190" alt="App showing a MacBook Pro PROLED and its corresponding identifier" src="https://github.com/user-attachments/assets/6b2db670-49e7-4de8-a7ca-b1064ae708a8" />
 
 ---
 
@@ -17,7 +15,7 @@ A lightweight Windows desktop application built with WinUI 3 to quickly look up 
 
 ## Tech Stack
 
-* **Language / Framework**: C# / .NET 8.0+
+* **Language / Framework**: C# / .NET 10.0
 * **UI Framework**: WinUI 3 (Windows App SDK)
 * **Design System**: Fluent Design (Mica)
 
@@ -28,7 +26,7 @@ A lightweight Windows desktop application built with WinUI 3 to quickly look up 
 ### Prerequisites
 
 * Any `Visual Studio` versions with `*.slnx` support (with **.NET desktop development** and **Windows application development** workloads installed)
-* `.NET SDK 8.0`
+* `.NET SDK 10.0`
 
 ---
 
