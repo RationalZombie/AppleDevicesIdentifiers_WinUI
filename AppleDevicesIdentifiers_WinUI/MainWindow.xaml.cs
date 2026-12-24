@@ -213,19 +213,20 @@ namespace AppleDevicesIdentifiers_WinUI
         #endregion
 
         #region 2. UI Interaction
-        private void CmbType_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        private void CmbType_SelectionChanged(
+            object sender, SelectionChangedEventArgs e)
         {
             if (CmbType.SelectedItem is ComboBoxItem selectedTypeItem)
             {
-                string categoryKey = selectedTypeItem.Tag?.ToString() ?? string.Empty;
+                string categoryKey =
+                    selectedTypeItem.Tag?.ToString() ?? string.Empty;
 
                 CmbModel.ItemsSource = null;
                 LblIdentifier.Text = string.Empty;
 
-                if (!string.IsNullOrEmpty(categoryKey) && _deviceDatabase.ContainsKey(categoryKey))
+                if (_deviceDatabase.TryGetValue(categoryKey, out var devices))
                 {
-                    CmbModel.ItemsSource = _deviceDatabase[categoryKey];
-                    CmbModel.DisplayMemberPath = "Name";
+                    CmbModel.ItemsSource = devices;
                 }
             }
         }

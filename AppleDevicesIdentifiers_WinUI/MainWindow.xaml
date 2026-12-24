@@ -49,8 +49,18 @@
             </ComboBox>
 
             <TextBlock Text="Device Marketing Name" Margin="0,20,0,5"/>
-            <ComboBox x:Name="CmbModel" SelectionChanged="CmbModel_SelectionChanged" HorizontalAlignment="Stretch"/>
+            <ComboBox
+                x:Name="CmbModel"
+                SelectionChanged="CmbModel_SelectionChanged"
+                HorizontalAlignment="Stretch">
 
+                <ComboBox.ItemTemplate>
+                    <DataTemplate x:DataType="local:DeviceItem">
+                        <TextBlock Text="{x:Bind Name, Mode=OneTime}"/>
+                    </DataTemplate>
+                </ComboBox.ItemTemplate>
+
+            </ComboBox>
             <Border Margin="0,30,0,0" Padding="15" CornerRadius="8" 
                     BorderThickness="1" BorderBrush="{ThemeResource SurfaceStrokeColorDefaultBrush}">
                 <StackPanel>
